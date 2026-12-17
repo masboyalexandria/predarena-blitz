@@ -1,0 +1,26 @@
+[package]
+name = "predarena-blitz"
+version = "0.1.0"
+description = "PredArena Blitz - Candle Clash: VRF-dealt 90s price-direction rounds, bets on MagicBlock Ephemeral Rollup"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "predarena_blitz"
+
+[features]
+no-entrypoint = []
+no-idl = []
+no-log-ix-name = []
+cpi = ["no-entrypoint"]
+idl-build = ["anchor-lang/idl-build"]
+default = []
+
+[dependencies]
+# Pinned exactly: MagicBlock docs + ephemeral-rollups-sdk 0.18.2 lockfile
+# test against anchor-lang 1.0.2. A floating "1.0.2" resolved to 1.2.2 and
+# produced an executable devnet rejected (sbpf_version not enabled).
+anchor-lang = { version = "=1.0.2", features = ["init-if-needed"] }
+# "vrf" re-exports ephemeral-vrf-sdk 0.18.2 (already in Cargo.lock) and the
+# #[vrf] / #[vrf_callback] macros; no separate ephemeral-vrf-sdk dep needed.
+ephemeral-rollups-sdk = { version = "0.18", features = ["anchor", "vrf"] }

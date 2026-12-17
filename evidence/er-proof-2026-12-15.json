@@ -1,0 +1,101 @@
+{
+  "steps": [
+    {
+      "name": "initialize",
+      "where": "base",
+      "signature": "3CmrfRrKqS5ddK7AuvE8CGERnjuDC97qsftythM26LNneygz4iZou4JWfSr8JusjR1tYmDzdmCzNU9zSCGbkyv89",
+      "at": "2026-12-15T11:27:28.908Z"
+    },
+    {
+      "name": "delegate",
+      "where": "base",
+      "signature": "64zTFm9sSBuCSYVEyMkSxfJcWub4j9UsrviWAaELu3Xp8SUwBjnSyyJwTTkQZUANyKWLrswB6CH43iH2w8eqPPoz",
+      "at": "2026-12-15T11:27:31.880Z"
+    },
+    {
+      "name": "increment-er-1",
+      "where": "er",
+      "signature": "271GbPLNbdtaFYoeZnuTouJ8SYYtzV6ioVXfSazvr93RYcqzBWNaWdrCCzZWrk7AoULEpoKFHyL8B9LaVfC1KLUD",
+      "at": "2026-12-15T11:27:35.592Z",
+      "latencyMs": 2042
+    },
+    {
+      "name": "increment-er-2",
+      "where": "er",
+      "signature": "23svbhNp6sLfDmELLqufP3ccTosvjAMp2fFPFsTJH5DwfLibaVtMRY45DUzJs7dXpU9DviQ5ma2cqvdM83SvDx32",
+      "at": "2026-12-15T11:27:36.567Z",
+      "latencyMs": 743
+    },
+    {
+      "name": "increment-er-3",
+      "where": "er",
+      "signature": "3MHMWhFEV6qTPcnuiF7H4EPZ6MqFazCN8iogLaTQFX8tUyc7wLnD2pJHo5opC1dmxSwRMdkWQY4zAyogiB3QXWaV",
+      "at": "2026-12-15T11:27:37.596Z",
+      "latencyMs": 746
+    },
+    {
+      "name": "commit",
+      "where": "er",
+      "signature": "HxuhcE2oZnpoVoVykeT8dSxRqjgHNr7MMbk6QTuzuJSDxjasFrfn4gJZCPqwXbU1moEx1Y8vJjeAk37r7TFZJeU",
+      "at": "2026-12-15T11:27:38.898Z"
+    },
+    {
+      "name": "increment-er-4",
+      "where": "er",
+      "signature": "2TLmjnmmmgbacq9UwWK8xCBWQKvmG8ZByVdb4ex3FQCGpnGvRPDKd3sLytQtsHhr9vg4HeQbTLqTeb87ck7ori4G",
+      "at": "2026-12-15T11:27:40.719Z",
+      "latencyMs": 746
+    },
+    {
+      "name": "increment-er-5",
+      "where": "er",
+      "signature": "2qjF1yHdikUVv2qejydZ8x3Aqu5C3u2yPziE8x2JQqiBkVyjK7Qkn89ZRTHW8i1s6FZ8yj4USCqAjeBSVWRvis5a",
+      "at": "2026-12-15T11:27:41.750Z",
+      "latencyMs": 744
+    },
+    {
+      "name": "commit-and-undelegate",
+      "where": "er",
+      "signature": "udrTyEKsdkX3ZRp9ehu9oJCjFDt4R8VEYQyJfihyz364xjB7Vdo5PTts8tFcb81wLNTMaRZjQBFZzX6VMZESx3a",
+      "at": "2026-12-15T11:27:43.063Z"
+    }
+  ],
+  "programId": "CgzSumu5hJu5AEuPESKpEekawhw2GfHZ3z4VbyTahEuB",
+  "counter": "3h1rhQaoYu8DHrZjKnJDhgiedDbG793Zwn5fdVQwuVfj",
+  "payer": "EhqsvV2UzaGDMBNhTfpYnHSBH29k3h5RAEBabWj1oKEz",
+  "baseRpc": "https://api.devnet.solana.com",
+  "erRpc": "https://devnet.magicblock.app",
+  "payerBalanceSolAtStart": 1.21782435,
+  "baseAfterDelegate": {
+    "owner": "DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh",
+    "count": 0,
+    "lamports": 455775,
+    "label": "base"
+  },
+  "erInitial": {
+    "owner": "CgzSumu5hJu5AEuPESKpEekawhw2GfHZ3z4VbyTahEuB",
+    "count": 0,
+    "lamports": 455775,
+    "label": "er"
+  },
+  "erAfterIncrements": {
+    "owner": "CgzSumu5hJu5AEuPESKpEekawhw2GfHZ3z4VbyTahEuB",
+    "count": 3,
+    "lamports": 455775,
+    "label": "er"
+  },
+  "baseAfterCommit": {
+    "owner": "DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh",
+    "count": 3,
+    "lamports": 455775,
+    "label": "base"
+  },
+  "baseFinal": {
+    "owner": "CgzSumu5hJu5AEuPESKpEekawhw2GfHZ3z4VbyTahEuB",
+    "count": 5,
+    "lamports": 455775,
+    "label": "base"
+  },
+  "completedAt": "2026-12-15T11:27:45.414Z",
+  "result": "delegate -> increment in ER -> commit -> commit_and_undelegate proven on devnet"
+}

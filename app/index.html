@@ -1,0 +1,136 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Candle Clash — PredArena Blitz</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;background:#0b0f1a;color:#e8ecf6}
+header{padding:20px 28px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #1e2740}
+h1{margin:0;font-size:28px}h1 span{color:#ffb020}.sub{color:#93a0bd;font-size:13px;margin-top:4px}
+main{display:grid;grid-template-columns:1fr 340px;gap:18px;padding:20px 28px;max-width:1280px;margin:auto}
+@media(max-width:900px){main{grid-template-columns:1fr}}
+.card{background:#121828;border:1px solid #1e2740;border-radius:16px;padding:18px}
+.price{font-size:42px;font-weight:800}.live{color:#2ee66b;font-size:12px;font-weight:700}
+canvas{width:100%;height:280px;background:#0d1322;border-radius:12px}
+.row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}.grow{flex:1}
+button{border:0;border-radius:12px;padding:14px 18px;font-weight:800;cursor:pointer;font-size:16px}
+.up{background:#16a34a;color:#fff}.down{background:#dc2626;color:#fff}.ghost{background:#1e2740;color:#e8ecf6}
+button:disabled{opacity:.45;cursor:not-allowed}
+input,select{background:#0d1322;color:#e8ecf6;border:1px solid #2a3554;border-radius:10px;padding:12px;font-size:16px}
+.bar{height:10px;background:#1e2740;border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;background:#ffb020;transition:width .3s}
+.kv{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px dashed #1e2740;font-size:14px}
+a{color:#7dd3fc}.small{font-size:12px;color:#93a0bd;line-height:1.5}.win{color:#2ee66b}.lose{color:#f87171}
+#log{font-size:13px;line-height:1.7;max-height:180px;overflow:auto}
+</style></head><body>
+<header><div><h1>🕯️ Candle <span>Clash</span></h1><div class="sub">PredArena Blitz · Solana Blitz v11 “Play the Market” · MagicBlock Ephemeral Rollup + VRF</div></div>
+<div class="small">Devnet · play money<br><span class="live">● LIVE oracle (ER)</span> <span id="slot"></span></div></header>
+<main>
+<section class="card">
+ <div class="row"><div class="grow"><div class="small" id="assetLabel">SOL / USD — MagicBlock Pyth Lazer feed on Ephemeral Rollup</div>
+ <div class="price" id="price">—</div><div class="small" id="fresh">connecting to devnet.magicblock.app…</div></div>
+ <select id="asset"><option value="SOL">SOL</option><option value="BTC">BTC</option><option value="ETH">ETH</option></select></div>
+ <canvas id="chart" width="900" height="280"></canvas>
+ <div class="row" style="margin-top:14px"><div class="grow"><div class="small">Round <b id="roundNo">1</b> · strike <b id="strike">—</b> · bonus tier <b id="bonus">—</b></div>
+ <div class="bar"><i id="timerBar" style="width:100%"></i></div></div><div class="price" style="font-size:30px" id="timer">60</div></div>
+ <div class="row" style="margin-top:14px">
+  <input id="amount" type="number" value="50" min="1" style="width:110px">
+  <button class="up grow" id="betUp">▲ UP <span id="oddsUp"></span></button>
+  <button class="down grow" id="betDown">▼ DOWN <span id="oddsDown"></span></button>
+ </div>
+ <p class="small">Parimutuel pool: your payout share = pool × your stake ÷ winning-side stake, × bonus tier. Price settles against the strike from the same on-chain oracle feed. Demo balance is play money; on-chain program + ER lifecycle are live on devnet (proof →).</p>
+ <div id="result" style="font-size:18px;font-weight:700"></div>
+</section>
+<aside>
+ <div class="card"><h3 style="margin-top:0">Your arena</h3>
+  <div class="kv"><span>Balance (play mUSDC)</span><b id="balance">1000</b></div>
+  <div class="kv"><span>Pool UP</span><b id="poolUp">0</b></div>
+  <div class="kv"><span>Pool DOWN</span><b id="poolDown">0</b></div>
+  <div class="kv"><span>Your bet</span><b id="myBet">—</b></div>
+  <div class="kv"><span>Rounds won / played</span><b id="score">0 / 0</b></div>
+  <div id="log" style="margin-top:10px"></div>
+ </div>
+ <div class="card" style="margin-top:18px"><h3 style="margin-top:0">On-chain proof (devnet)</h3>
+  <div class="small">
+  Program: <a href="https://explorer.solana.com/address/CgzSumu5hJu5AEuPESKpEekawhw2GfHZ3z4VbyTahEuB?cluster=devnet">CgzSumu5…TahEuB</a><br>
+  ER delegate tx: <a href="https://explorer.solana.com/tx/64zTFm9sSBuCSYVEyMkSxfJcWub4j9UsrviWAaELu3Xp8SUwBjnSyyJwTTkQZUANyKWLrswB6CH43iH2w8eqPPoz?cluster=devnet">64zTFm9s…eqPPoz</a><br>
+  Lifecycle proven 15 Dec: initialize → delegate → 3× increment in ER → commit → 2× increment → commit+undelegate (count 5 back on base layer).<br><br>
+  <b>Honest status:</b> the practice game above deals locally for instant play. The on-chain panel below is the real thing, proven end-to-end on devnet 18 Dec 2026: VRF dealt BTC +30 bps / 1.5× bonus, bets placed as ER transactions (pool UP 100 / DOWN 50), oracle settlement DOWN, winner claimed 225 play, state committed + undelegated back to base layer, withdraw verified. Round PDA ExR9sm2f…dR3KfYoi.
+</div>
+ </div>
+</aside><section class="card" style="grid-column:1/-1">
+ <h3 style="margin-top:0">⛓️ Play a real on-chain round (devnet)</h3>
+ <p class="small">Full loop with a burner wallet stored only in your browser: VRF deals the card on the base layer → round + ledgers delegate to the MagicBlock Ephemeral Rollup → you bet against a house bot (second burner in your browser, opposite side, 50) → oracle settlement → claim → commit/undelegate → withdraw. Play money, devnet SOL for fees only.</p>
+ <div class="kv"><span>Burner</span><b id="ocBurner">—</b></div>
+ <div class="kv"><span>House bot</span><b id="ocHouse">—</b></div>
+ <div class="kv"><span>Round PDA</span><b id="ocRound">—</b></div>
+ <div class="kv"><span>Card / pools / strike</span><b id="ocState">not started</b></div>
+ <div class="kv"><span>Your ledger balance</span><b id="ocBalance">—</b></div>
+ <div class="row" style="margin-top:12px">
+  <button class="ghost" id="ocFund">1 · Fund burners (devnet airdrop)</button>
+  <button class="ghost" id="ocStart">2 · Start on-chain round (VRF deal → delegate → open)</button>
+  <input id="ocAmount" type="number" value="100" min="1" style="width:100px">
+  <button class="up" id="ocUp" disabled>▲ Bet UP (ER tx)</button>
+  <button class="down" id="ocDown" disabled>▼ Bet DOWN (ER tx)</button>
+  <button class="ghost" id="ocReset">Reset burners</button>
+ </div>
+ <div id="ocLog" style="font-size:13px;line-height:1.7;max-height:260px;overflow:auto;margin-top:10px"></div>
+</section>
+</main>
+<script>
+const FEEDS={SOL:'ENYwebBThHzmzwPLAQvCucUTsjyfBSZdD9ViXksS4jPu',BTC:'71wtTRDY8Gxgw56bXFt2oc6qeAbTxzStdNiC425Z51sr',ETH:'5vaYr1hpv8yrSpu8w3K95x22byYxUJCCNCSYJtqVWPvG'};
+const ER='https://devnet.magicblock.app';
+let asset='SOL',price=null,history=[],balance=1000,poolUp=0,poolDown=0,myBet=null,strike=null,bonus=1,roundNo=1,secs=60,won=0,played=0,locked=false;
+const $=id=>document.getElementById(id);
+const fmt=n=>n==null?'—':'$'+n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+async function poll(){
+ try{
+  const r=await fetch(ER,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({jsonrpc:'2.0',id:1,method:'getAccountInfo',params:[FEEDS[asset],{encoding:'base64'}]})});
+  const j=await r.json();const raw=Uint8Array.from(atob(j.result.value.data[0]),c=>c.charCodeAt(0));
+  const dv=new DataView(raw.buffer);const p=Number(dv.getBigInt64(73,true))/1e8;const t=Number(dv.getBigInt64(93,true));
+  price=p;$('slot').textContent='slot '+j.result.context.slot;
+  $('price').textContent=fmt(p);$('fresh').textContent='oracle publish '+new Date(t*1000).toLocaleTimeString()+' · age '+Math.max(0,Math.round(Date.now()/1000-t))+'s';
+  history.push(p);if(history.length>120)history.shift();draw();
+  if(strike===null)startRound();
+ }catch(e){$('fresh').textContent='oracle read failed, retrying…';}
+}
+function draw(){
+ const c=$('chart'),x=c.getContext('2d');x.clearRect(0,0,c.width,c.height);if(history.length<2)return;
+ const min=Math.min(...history,strike||1e18),max=Math.max(...history,strike||0),pad=(max-min)*.15||1;
+ const Y=v=>c.height-((v-min+pad)/(max-min+2*pad))*c.height;
+ if(strike){x.strokeStyle='#ffb020';x.setLineDash([6,5]);x.beginPath();x.moveTo(0,Y(strike));x.lineTo(c.width,Y(strike));x.stroke();x.setLineDash([]);}
+ x.strokeStyle=price>=strike?'#2ee66b':'#f87171';x.lineWidth=2.5;x.beginPath();
+ history.forEach((v,i)=>{const px=i/(119)*c.width;i?x.lineTo(px,Y(v)):x.moveTo(px,Y(v));});x.stroke();
+}
+function odds(){const t=poolUp+poolDown;$('oddsUp').textContent=poolUp?('×'+(t/poolUp*bonus).toFixed(2)):'';$('oddsDown').textContent=poolDown?('×'+(t/poolDown*bonus).toFixed(2)):'';
+ $('poolUp').textContent=poolUp;$('poolDown').textContent=poolDown;$('balance').textContent=balance.toFixed(0);}
+function startRound(){
+ strike=price;secs=60;locked=false;myBet=null;poolUp=0;poolDown=0;
+ bonus=[1,1,1.25,1.5,2][Math.floor(Math.random()*5)];
+ // house seed so odds exist from the first second
+ poolUp=100+Math.floor(Math.random()*150);poolDown=100+Math.floor(Math.random()*150);
+ $('strike').textContent=fmt(strike);$('bonus').textContent=bonus.toFixed(2)+'×';$('roundNo').textContent=roundNo;
+ $('myBet').textContent='—';$('result').textContent='';$('betUp').disabled=$('betDown').disabled=false;odds();draw();
+}
+function bet(side){
+ const amt=Math.min(balance,Math.max(1,+$('amount').value||0));if(locked||myBet||amt<=0)return;
+ balance-=amt;myBet={side,amt};side==='UP'?poolUp+=amt:poolDown+=amt;
+ $('myBet').textContent=side+' '+amt;$('betUp').disabled=$('betDown').disabled=true;odds();
+ log('Bet '+side+' '+amt+' @ strike '+fmt(strike));
+}
+function settle(){
+ locked=true;played++;const up=price>strike,flat=Math.abs(price-strike)/strike<1e-6;
+ let msg='Round '+roundNo+': '+fmt(strike)+' → '+fmt(price)+' — '+(flat?'FLAT, refund':up?'UP wins':'DOWN wins');
+ if(myBet){
+  if(flat){balance+=myBet.amt;msg+=' · refunded '+myBet.amt;}
+  else if((myBet.side==='UP')===up){const winPool=up?poolUp:poolDown;const pay=myBet.amt*(poolUp+poolDown)/winPool*bonus;balance+=pay;won++;msg+=' · YOU WIN +'+pay.toFixed(0);}
+  else msg+=' · you lose '+myBet.amt;
+ }
+ $('result').innerHTML='<span class="'+(msg.includes('WIN')?'win':'')+'">'+msg+'</span>';log(msg);
+ $('score').textContent=won+' / '+played;odds();roundNo++;
+ setTimeout(()=>{if(price)startRound();},4000);
+}
+function log(s){$('log').innerHTML='<div>'+new Date().toLocaleTimeString()+' · '+s+'</div>'+$('log').innerHTML;}
+setInterval(()=>{if(strike===null||locked)return;secs--;$('timer').textContent=Math.max(0,secs);$('timerBar').style.width=(secs/60*100)+'%';if(secs<=0)settle();},1000);
+$('betUp').onclick=()=>bet('UP');$('betDown').onclick=()=>bet('DOWN');
+$('asset').onchange=e=>{asset=e.target.value;history=[];strike=null;$('assetLabel').textContent=asset+' / USD — MagicBlock Pyth Lazer feed on Ephemeral Rollup';poll();};
+poll();setInterval(poll,1000);
+</script><script src="https://unpkg.com/@solana/web3.js@1.99.0/lib/index.iife.min.js"></script>
+<script src="onchain.js"></script>
+</body></html>

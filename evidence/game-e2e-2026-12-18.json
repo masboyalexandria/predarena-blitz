@@ -1,0 +1,203 @@
+{
+  "programId": "CgzSumu5hJu5AEuPESKpEekawhw2GfHZ3z4VbyTahEuB",
+  "steps": [
+    {
+      "name": "init-player-1",
+      "signature": "3mHJfQMwx2grmxVzLezjSngB4zqGmG7CtcPKiAjJqoDCxmXmA9Zx4C3VxJHH9qP8ZP3m18f8z8tU4c3GmUD6TeKb",
+      "at": "2026-12-17T22:27:18.316Z"
+    },
+    {
+      "name": "init-player-2",
+      "signature": "39HjAb6ic8AQeVUqK2ej4DvvTYwBaH3EyK37SEERoFD5ADHELWzUtppSLX2UUJsSdEyFRjacq7bdLkVMpCAx6AfD",
+      "at": "2026-12-17T22:27:21.409Z"
+    },
+    {
+      "name": "create-round",
+      "signature": "5FTDsHf5XU17ZSpGYHgnoRKN6U3dTV4NnPXMuR5bC8VPMWgV3aLWCSzKnFTHTTPudmgCULtmdzTWxKazdSVCiSWS",
+      "at": "2026-12-17T22:27:24.443Z"
+    },
+    {
+      "name": "delegate-round",
+      "signature": "1warkULMe1AGKEJf3EEtLN4sa9J2Y5PweyhJ67BmRiwTshprP2BcCiihcEMPfYQKBZR5zo8ne1GaqDfwSb3Bk4W",
+      "at": "2026-12-17T22:27:27.538Z"
+    },
+    {
+      "name": "delegate-player-1",
+      "signature": "3RtnXX6iZkoukQZdCXRuJir4b2yDtScxzNhc4WgFEiRKTCPGqVAxVbH7wPHn8WZmPXykTP74kKUiFA4jqe3e1MBg",
+      "at": "2026-12-17T22:27:30.555Z"
+    },
+    {
+      "name": "delegate-player-2",
+      "signature": "595A2kjHXHk5yxHms8Q4ybGFBeKsMfGwE3vunmXJSWgQCK5QFy8hinHk4k8npENMmj15XGBFLdfH29b1GZ9cCGGX",
+      "at": "2026-12-17T22:27:33.557Z"
+    },
+    {
+      "name": "open-round-er",
+      "signature": "xNNaaAf4Be5Ybx38YftB4N3rKqdvXWfPrUCDPt4bsMNEzFcfT87zoZeuNAXr9cjUyLh8BS7VVUU6DAKgmifaiac",
+      "at": "2026-12-17T22:27:58.912Z"
+    },
+    {
+      "name": "place-bet-up-100-er",
+      "signature": "5j8wpjU7Fv2sgr9GDNdvg8CaT5X6H5uGtGtVtJ4H2JVBipnmhybrF4pszQ7HCEy9nhK262cxECKqE2bd9Z6WtJo",
+      "at": "2026-12-17T22:28:04.387Z"
+    },
+    {
+      "name": "place-bet-down-50-er",
+      "signature": "gnmL5U1zb3mNaUF3hcvc4EwuzVRfU9GCBGCPa9TLGCJNWwPovBuXCCP13KyPoWkRG5sRbM226xFEZvTinYBwmHC",
+      "at": "2026-12-17T22:28:08.861Z"
+    },
+    {
+      "name": "lock-round-er",
+      "signature": "41zx9goq39jLrcfb59yMLbo24a5agqYfpVVnaaiLQUxpJFXgDrBZJf4CwHAoTQdKeYLcDX6FwuRv4CV5PsDBJ8DK",
+      "at": "2026-12-17T22:29:04.013Z"
+    },
+    {
+      "name": "settle-round-er",
+      "signature": "4tEFrmPyRrsLpSsQQeyY2LSWNS9KrXFdsroZ9VyYFYEopiKZaS479vsgtt1sZQRWLneJT1GiLK4Lhg98VBGJ4WaQ",
+      "at": "2026-12-17T22:29:04.700Z"
+    },
+    {
+      "name": "claim-payout-1-er",
+      "signature": "5DQDHG11HGF4REbWvJeccgCaNg21kHRaVSomZi173qnpFFRkkWDvW8Qn2W5AiYXJjibabvKSxEfNgbAxa7F8Xt5U",
+      "at": "2026-12-17T22:29:05.613Z"
+    },
+    {
+      "name": "claim-payout-2-er",
+      "signature": "2W8TcDLWeNjUf1hsMzFsTws7ep8LJbKKC6CHaTooPmbwJoBbBTREGdCckES8dVak4tjPjgafnYsR4jjRLxmJUZ7W",
+      "at": "2026-12-17T22:29:06.295Z"
+    },
+    {
+      "name": "commit-round-er",
+      "signature": "4NCbX5u6rRhz9L8ujdNw3onTsXErUBojb9Gu1fkHdYQcJjcWTprdcQsYKspUsMHXSbTHwPzzkdCBTcWeDQdf362q",
+      "at": "2026-12-17T22:29:07.434Z"
+    },
+    {
+      "name": "undelegate-round-er",
+      "signature": "4hY4CJ9DUFwm1iy8VsjcfaVBVnnqe9KReTjRRc9XSSwEDD2t6gv4AgoEmju6Fgu75Fgw8xNqra6UCwfEUtgtkwuU",
+      "at": "2026-12-17T22:29:08.112Z"
+    },
+    {
+      "name": "undelegate-player-1-er",
+      "signature": "RGmYkSmp2nW6XX6xURcQpiKzue4qASPihrTps8oiMLc9B6d1TCARruqY3zraEm4dVGePkztUfKCJxdbXeBptwmN",
+      "at": "2026-12-17T22:29:08.804Z"
+    },
+    {
+      "name": "undelegate-player-2-er",
+      "signature": "5hADdmg9r2vYH6K49Mv7VRTYcdHwHLHxv4etbJRgNxBa8n7xfgB5F4omvczV14jTFGMaPKvmL7Qk4e1xy62y8NjK",
+      "at": "2026-12-17T22:29:09.482Z"
+    },
+    {
+      "name": "withdraw-10-base",
+      "signature": "5V3SPK5Uf23u3R7n1WzpUbPeeBYrmszRk58Csz7pqPmaWpfQkK1MhV4dmNR3KsrdRDtCWjeyeytrimQHgEhuNBds",
+      "at": "2026-12-17T22:29:13.679Z"
+    }
+  ],
+  "startedAt": "2026-12-17T22:27:14.166Z",
+  "payer": "EhqsvV2UzaGDMBNhTfpYnHSBH29k3h5RAEBabWj1oKEz",
+  "player2": "J3qh3hkLG4XdXAFGfkt3nC5zGmTNyY4TfWi4hkJKQfqJ",
+  "ledger1": "Ed2kEustWWhVX42YpAWUNGSLSjSd38XVF17Tc76wiRdT",
+  "ledger2": "HGHbpi3UseTzsZ2HjHD24gW4NTPuy29vzqsVZC1eBukL",
+  "roundId": "1797546441",
+  "round": "ExR9sm2fyqcLJbWDSXUhK1sEnqizt7dnGdosrA3KfYoi",
+  "dealtCard": {
+    "status": 1,
+    "asset": "BTC",
+    "strikeOffsetBps": 30,
+    "bonusBps": 15000,
+    "poolUp": "0",
+    "poolDown": "0",
+    "openPrice": "0",
+    "strikePrice": "0",
+    "endPrice": "0",
+    "outcome": 0,
+    "bettingDeadline": 0
+  },
+  "opened": {
+    "status": 3,
+    "asset": "BTC",
+    "strikeOffsetBps": 30,
+    "bonusBps": 15000,
+    "poolUp": "0",
+    "poolDown": "0",
+    "openPrice": "4558644510760",
+    "strikePrice": "4572320444292",
+    "endPrice": "0",
+    "outcome": 0,
+    "bettingDeadline": 1797546538
+  },
+  "betLatencyMs": 4186,
+  "bet2LatencyMs": 4475,
+  "afterBets": {
+    "status": 3,
+    "asset": "BTC",
+    "strikeOffsetBps": 30,
+    "bonusBps": 15000,
+    "poolUp": "100",
+    "poolDown": "50",
+    "openPrice": "4558644510760",
+    "strikePrice": "4572320444292",
+    "endPrice": "0",
+    "outcome": 0,
+    "bettingDeadline": 1797546538
+  },
+  "settled": {
+    "status": 5,
+    "asset": "BTC",
+    "strikeOffsetBps": 30,
+    "bonusBps": 15000,
+    "poolUp": "100",
+    "poolDown": "50",
+    "openPrice": "4558644510760",
+    "strikePrice": "4572320444292",
+    "endPrice": "4561895627217",
+    "outcome": 2,
+    "bettingDeadline": 1797546538
+  },
+  "ledger1AfterClaim": {
+    "balance": "900",
+    "activeAmount": "0",
+    "activeSide": 0,
+    "wins": 0,
+    "played": 1,
+    "withdrawnTotal": "0"
+  },
+  "ledger2AfterClaim": {
+    "balance": "1175",
+    "activeAmount": "0",
+    "activeSide": 0,
+    "wins": 1,
+    "played": 1,
+    "withdrawnTotal": "0"
+  },
+  "baseRoundFinal": {
+    "status": 5,
+    "asset": "BTC",
+    "strikeOffsetBps": 30,
+    "bonusBps": 15000,
+    "poolUp": "100",
+    "poolDown": "50",
+    "openPrice": "4558644510760",
+    "strikePrice": "4572320444292",
+    "endPrice": "4561895627217",
+    "outcome": 2,
+    "bettingDeadline": 1797546538
+  },
+  "ledger1BaseFinal": {
+    "balance": "900",
+    "activeAmount": "0",
+    "activeSide": 0,
+    "wins": 0,
+    "played": 1,
+    "withdrawnTotal": "0"
+  },
+  "ledger1AfterWithdraw": {
+    "balance": "890",
+    "activeAmount": "0",
+    "activeSide": 0,
+    "wins": 0,
+    "played": 1,
+    "withdrawnTotal": "10"
+  },
+  "completedAt": "2026-12-17T22:29:13.763Z",
+  "result": "full game round proven: VRF deal -> delegate -> ER open/bets/lock/settle/claim -> commit+undelegate -> withdraw"
+}

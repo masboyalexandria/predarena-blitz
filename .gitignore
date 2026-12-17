@@ -1,0 +1,8 @@
+target/
+.cargo-target/
+.tmp/
+node_modules/
+.anchor/
+app/.next/
+*.log
+scripts/.player2-devnet.json

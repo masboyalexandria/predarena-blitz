@@ -1,0 +1,32 @@
+{
+  "rounds": [
+    {
+      "roundId": "1797399808",
+      "round": "EUEzTQpnuKc3igjrgmxhxEANvHR8zX6AZFH7RdPftPVK",
+      "creator": "EhqsvV2UzaGDMBNhTfpYnHSBH29k3h5RAEBabWj1oKEz",
+      "createRoundTx": "YyCVqkmcbXHNU5LVzggk9BN6Zc1zDbBiRSGCt5eBGpWpnkDnJjd1GUMwiTWzY7BzbqtFh1JAeUZGNQjEs78PnJu",
+      "status": 1,
+      "card": {
+        "asset": 2,
+        "assetName": "ETH",
+        "strikeOffsetBps": -50,
+        "bonusBps": 15000
+      },
+      "randomnessHex": "cf6b343230fa11966c46edfda18aa10e46404f2eb07c55d8f5ad82a3dec08487",
+      "callerSeedHex": "893fa042e6fed09287e17d51c8255a5de3a078acdce084aa8580c7e5623eb49a",
+      "createdAt": 1797399896,
+      "dealtAt": 1797399896,
+      "queue": "Cuj97ggrhhidhbu39TijNVqE74xvKJ69gDervRUXAxGh",
+      "scopedVrfIdentity": "CxNukvmm2cFQ5shKLqAQFyFKD8qCRTn5W2th5jwkPxxq",
+      "verifiedAt": "2026-12-16T05:45:27.180Z",
+      "createRoundSlot": 533601601,
+      "vrfCallbackTx": "4c7DVHcpsdS6b94noEcTA3rEyQf4bcyJxBzNTqredjYufoxRrf5RQ8424dd3Qma6HSdeFNmKQjSknE4fUFYL97sD",
+      "vrfCallbackSlot": 533601603,
+      "callbackLatencySlots": 2
+    }
+  ],
+  "programId": "CgzSumu5hJu5AEuPESKpEekawhw2GfHZ3z4VbyTahEuB",
+  "deployTx": "4FfRPjdY1pQGVhz7XiDaVYJjhdReAwzeEPGR9ojVLuHfsf5UYmCphkDoYi3kqi2fKm9rRkbA6jz33pN6GCKxLuyS",
+  "soSha256": "191905425f3de7d33be410fc8b9fb4a1f347d5b0fb2ea64bed7618b987472387",
+  "soBytes": 316728
+}

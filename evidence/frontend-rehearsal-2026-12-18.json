@@ -1,0 +1,132 @@
+{
+  "burner": "FRzPRG2DhALcQspWf9ndnv71e2ZpvKSP7TpaJVsYvFcK",
+  "house": "5MLf7TZSKMKEGKypNsfLbmmp56LhmpDfDTPnsxXSdT5f",
+  "steps": [
+    {
+      "name": "fund-FRzPRG",
+      "signature": "66gaV6zqETsgdQqxi8TpZF337bLwPaeF97vqezcXX98tCgBEPbx5H6ZZr9QhkGzkxAkhGz72XryTW9CbJ2fLRurs"
+    },
+    {
+      "name": "fund-5MLf7T",
+      "signature": "88TcmTd9W5MGAf9bm3QTULGmnW2ikcVzswzDZDZ76XcV6E5gmx9mYuwzU9wubhpvzDof14xHiMhKiA2n2yUmodH"
+    },
+    {
+      "name": "burner init_player",
+      "signature": "57KqfWzu1TnzsajrxiMmK9nsXCwAhgbBf16cmGWk348jQHAWrDVLBxwCZ6x19JFZmkYg6GHdjuBc1ifE7NsRGZF6"
+    },
+    {
+      "name": "burner delegate_player",
+      "signature": "2FJj8TzzZwFYd7UCcK2BTMp3rFEJ7LS3EecfMjofsUSakWSbsJt7gLDxVChjwr5VorewTFxh4fQFYQYsHues2Pea"
+    },
+    {
+      "name": "house init_player",
+      "signature": "2Y95VJLcLGJS3eKnHQY3bsRRYKgoTNfFjpTkwqcx5QvCgxgrq6UnbTdQ1Bf6r7bHam59XJbLQh2E3kxmsPpUD3Uv"
+    },
+    {
+      "name": "house delegate_player",
+      "signature": "3L5LvgTfLypw2PoEP6yQcXxeKnEEzWJFas3ggR7C6z9Hrx7Qz1ggP7FnYw655bza82aodW6kToCnGKGKCDDYvd4S"
+    },
+    {
+      "name": "create_round",
+      "signature": "3U3AS64VejTnUeDYutM6Lz8ndLyUpE1yHBxjfSFue2QAfsXg71RJo2rm5kMdR4B7vyzohfNhMokbuy1EvUvnGytH"
+    },
+    {
+      "name": "delegate_round",
+      "signature": "CEYjamKBAFVPM72Amd4aES5Rf7GtCGsThSxvvC9pXQZZLeH2UCvcdyNd3hhgvCZqzJD9fFc7g6nn8WUxJXipn2H"
+    },
+    {
+      "name": "open_round",
+      "signature": "3z3x2QZoa6Ay5udmu1ag8wePecrjGpXGHNDHHHxtwVomqQX6rzmbUs1UaykyWSXbDWdu3nn7mxUfH1tWuysGAExn"
+    },
+    {
+      "name": "place_bet UP 100",
+      "signature": "4r1TkTC2EBHpM6yjqZyHLKX6DArmuWSBeZYucaox8PUwFPfXjypqXgYayARkME2zwWcoywk4R2apta2NYPrgdnJe"
+    },
+    {
+      "name": "house place_bet DOWN 50",
+      "signature": "21k3skv9VDnpyD1W1D6ZnkwYQsf8PvhHPEkKgUeLsJhXxqSCrhgiiYewoNGbJremuD8aYaxVbymBdQVNo7W8nZij"
+    },
+    {
+      "name": "lock_round",
+      "signature": "bpzaZ8y6PMQ8rTJv3GiLMPah6uR4jnLFvgqKvGrRxMzN8Pg7xdRN6y6q9PSdc7wnsMEpib5LDo65zcB1hafQ31j"
+    },
+    {
+      "name": "settle_round",
+      "signature": "2qXdbhHRfeec2eUVAbrPxTcQpr4EKfjaZBT3BjXbW4vgCsavAxjxHdowrm2MYCPcHRkpv8vmtiWL6qUjfAUEvqcW"
+    },
+    {
+      "name": "claim_payout",
+      "signature": "3mo6iTJTQ5g8TEQGWhkLFwmaUM3GjWCskdWdBW2Tmo78dWiR7tva3PvTSySzUXNqvoMQzSvPrn9846BJiYMyNNj5"
+    },
+    {
+      "name": "house claim_payout",
+      "signature": "577JAysVKaE7tYM6KJu2ZyyYWZTFzyni2XyWZVV8jZj9jGQ7bLBAo1NaXApmjJURxnA86LXDBG3hHJcJSL3BCG1S"
+    },
+    {
+      "name": "commit_round",
+      "signature": "CppxNYN8jxBwBW4LWAJQHHXZ6A5ERjp6KTRz9zYfyS1DP4WLYL5f5xNRPgHyWcAjZqBPtfL2thGF1dbL9yg5TyR"
+    },
+    {
+      "name": "undelegate_round",
+      "signature": "5egA4VNAFeRGysjkQDSraG9ytj5NJgJpuC4KehtnzYm4YTJ4Cqt5Xt4ppgf1ZM8XqFCRR6YRchZQsc8gvczS4UL9"
+    },
+    {
+      "name": "undelegate_player",
+      "signature": "4FywgqAJ8MV9EA8SwkE7yw9kMqmud1oFuEpETfgN2eDJoQnrS4D1JChXvhLUGBGtZcgfEbkkST94NESBnx1o12D8"
+    },
+    {
+      "name": "house undelegate_player",
+      "signature": "3TbqHotwSKzcfNxZv5xDZ5jS4PJHYzcz2NbBRMPdNiVKGZeWsdSz5mbfp8FRGfVAZwptcWDjbEJBxAfvthJL9ud3"
+    },
+    {
+      "name": "withdraw 10",
+      "signature": "5DXur5pgSfj9P3oFwpH8ZJcZLaKuxiAc76ntvb93Cy7s3MtvYQec31eysS2YnNVjMLYFbRaWhJjW3einxvt3z3Ea"
+    }
+  ],
+  "startedAt": "2026-12-17T22:30:33.975Z",
+  "note": "fresh burners, raw ix encoding identical to app/onchain.js; funded from builder (RPC airdrop faucet closed)",
+  "round": "CJVKaxnayXMkQBpxRhapJmMxccZScLnTkcamJXwFuMwk",
+  "roundId": 1797546648,
+  "card": {
+    "status": 1,
+    "asset": 0,
+    "offsetBps": 40,
+    "bonusBps": 10000,
+    "poolUp": 0,
+    "poolDown": 0,
+    "strike": 0,
+    "end": 0,
+    "deadline": 0,
+    "outcome": 0,
+    "assetName": "SOL"
+  },
+  "opened": {
+    "status": 3,
+    "asset": 0,
+    "offsetBps": 40,
+    "bonusBps": 10000,
+    "poolUp": 0,
+    "poolDown": 0,
+    "strike": 57.35291987,
+    "end": 0,
+    "deadline": 1797546716,
+    "outcome": 0
+  },
+  "betLatencyMs": 688,
+  "settled": {
+    "status": 5,
+    "asset": 0,
+    "offsetBps": 40,
+    "bonusBps": 10000,
+    "poolUp": 100,
+    "poolDown": 50,
+    "strike": 57.35291987,
+    "end": 57.29605405,
+    "deadline": 1797546716,
+    "outcome": 2
+  },
+  "burnerBalanceBase": 900,
+  "burnerBalanceAfterWithdraw": 890,
+  "completedAt": "2026-12-17T22:32:10.209Z",
+  "result": "judge-path rehearsal passed with fresh burners and frontend raw encoding"
+}
